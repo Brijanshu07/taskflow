@@ -5,12 +5,12 @@ export default defineConfig({
   plugins: [react()],
   server: {
     port: 5173,
-    proxy: {
-      "/api": {
-        target: "https://taskflow-backend-3c7b.up.railway.app",
-        changeOrigin: true,
-        secure: true,
-      },
-    },
+    // proxy: {
+    //   "/api": {
+    //     target: "https://taskflow-backend-3c7b.up.railway.app",
+    //     changeOrigin: true,
+    //     secure: true,
+    //   },
+    // },
   },
 });
